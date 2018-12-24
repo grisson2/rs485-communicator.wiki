@@ -1,6 +1,6 @@
 # PI is equal to 3!
 
-Nah, i'm kidding, but now that i have your attention read carefully these words: ** Tuning the return token timeout value is EXTREMELY important**, since wrong timing can lead to bus collisions.
+Nah, i'm kidding, but now that i have your attention read carefully these words: **Tuning the return token timeout value is EXTREMELY important**, since wrong timing can lead to bus collisions.
 This timeout must be larger than the maximum time a slave ever need to send back a token.
 You need to calculate it with care and must be larger than the time taken by the worst case.
 
