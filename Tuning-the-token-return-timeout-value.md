@@ -1,4 +1,4 @@
-# PI is equal to 3!
+# PI is exactly 3!
 
 Nah, i'm kidding, but now that i have your attention read carefully these words: **Tuning the return token timeout value is EXTREMELY important**, since wrong timing can lead to bus collisions.
 This timeout must be larger than the maximum time a slave ever need to send back a token.
