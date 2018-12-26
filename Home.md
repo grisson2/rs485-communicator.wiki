@@ -23,15 +23,15 @@ Again, for longer and more frequent messages, i will consider to switch to ether
 Arduino provide a TTL serial port, suitable for short range communication. Long range communication is not supported by TTL so we have to use a more suitable way for long distance transmission.
 This way is the Rs485 serial protocol. Reference here: https://en.wikipedia.org/wiki/RS-485
 
-The Rs485 have some interesting features:
+The RS485 have some interesting features:
 
 * Support transmissions on cables with lenght up to 1200mt
 * High interference resistance
-* There are pre-built boards for arduino acting like TTL-Rs485 bridges: http://wiki.iteadstudio.com/MAX485_MODULE. These boards are extremely cheap and they work out of the box
+* Transceiver integration is quite easy and requires just an IC and a bunch of resistors.
 
 But lack of other features:
 
-* RS485 protocol is not as fast as the ethernet(and cannot be solved).
+* RS485 protocol is not as fast as the ethernet (and that point cannot be solved).
 * RS485 protocol describes only the phisycal layer of the OSI stack. Everithing about the device addressing and message flow is demended to the developer. This library try to manage these lacks.
 
 About these lacks a question automatically popup:
