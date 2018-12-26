@@ -1,6 +1,7 @@
 # RS485-comminicator
 RS485-comminicatoris a serial synchronization library for master to multi-slave communication designed to work on a RS485 bus. The main purposes of this library are:
 * **Organize serial data transfer** in order to avoid collisions when multiple devices uses the same shared medium (like a RS485 bus). This is done by a token-driven logic.
+* **All-to-All communication**: most of the libraries i've found just allow a **master-slave** communication. In my library a device can send a message to any other device.
 * **Message integrity** in order to detect when errors occurs during trnsmission. This is done by crc8 checks
 Protocol description
 Informations about protocol logic, with explicative diagrams can be found on the [RS485-communicator serial protocol documentation](https://github.com/grisson2/rs485-communicator/wiki/Synchronization-protocol-&-frame-structure).
@@ -35,8 +36,10 @@ But lack of other features:
 * RS485 protocol describes only the phisycal layer of the OSI stack. Everithing about the device addressing and message flow is demended to the developer. This library try to manage these lacks.
 
 About these lacks a question automatically popup:
+
 **Q**: Why do you have implemented board to board communication via a dedicated serial protocol instead of using the super-stable ethernet communication and all the advantage of his protocols?
-**A**: Because i want to burn out my brain by developing something just to see if i can do it.
+**A1**: Because i was fascinated from the rugged capability of this kind of transmission.
+**A2**: Because i wanted to burn out my brain by developing something just to see if i can do it.
 
 # Translation help.
 English isn't my native language, and i am aware that i may have written unclear words. If you want to contribute, a lexical and logical checkup of the written words will be very appreciated!
