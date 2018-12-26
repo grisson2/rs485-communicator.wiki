@@ -38,7 +38,9 @@ But lack of other features:
 About these lacks a question automatically popup:
 
 **Q**: Why do you have implemented board to board communication via a dedicated serial protocol instead of using the super-stable ethernet communication and all the advantage of his protocols?
+
 **A1**: Because i was fascinated from the rugged capability of this kind of transmission.
+
 **A2**: Because i wanted to burn out my brain by developing something just to see if i can do it.
 
 # Translation help.
