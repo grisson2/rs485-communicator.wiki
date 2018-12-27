@@ -43,5 +43,14 @@ About these lacks a question automatically popup:
 
 **A2**: Because i wanted to burn out my brain by developing something just to see if i can do it.
 
+# Useful links
+
+[The RS485 design guide by TI](http://www.ti.com/lit/an/slla272c/slla272c.pdf)
+
+[Analog devices circuit implementation guide](https://www.analog.com/media/en/technical-documentation/application-notes/AN-960.pdf)
+
+[Maxim integrated guidelines for RS485 proper wiring](https://pdfserv.maximintegrated.com/en/an/AN763.pdf)
+
+
 # Translation help.
 English isn't my native language, and i am aware that i may have written unclear words. If you want to contribute, a lexical and logical checkup of the written words will be very appreciated!
