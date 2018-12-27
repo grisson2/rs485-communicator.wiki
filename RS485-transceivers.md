@@ -22,6 +22,6 @@ As you can see, Driver enable pin is tied to a pullup resistor, making it behave
 These ic's are the pure transceiver without additional modules. While they are for sure more compact than the prebuilt module, they are most of the times more expensive but if we get them from an affordable distributor we are sure that we will not have any functional problem.
 I tried with [Maxim integrated IC MAX485](https://datasheets.maximintegrated.com/en/ds/MAX1487-MAX491.pdf) from [RS Components](https://www.rs-online.com) and i had literally zero problems making them work in my [Circuit sample](https://github.com/grisson2/rs485-communicator/wiki/Circuit-sample-&-cable).
 
-Also, you can check for Texas instruments's [SN65LBC184](http://www.ti.com/lit/ds/symlink/sn65lbc184.pdf) who is pi-pin compatible with the MAX485 but also have a transient voltage suppressor in order to protect the IC from high voltage interferences.
+Also, you can check for Texas instruments's [SN65LBC184](http://www.ti.com/lit/ds/symlink/sn65lbc184.pdf) or newest [THVD1419](http://www.ti.com/lit/ds/symlink/thvd1429.pdf) who are pin-to-pin compatible with the MAX485 but also have a transient voltage suppressor in order to protect the IC from high voltage interferences.
 
  
