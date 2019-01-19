@@ -43,6 +43,10 @@ About these lacks a question automatically popup:
 
 **A2**: Because i wanted to burn out my brain by developing something just to see if i can do it.
 
+# Classes method documentation
+
+See [the wiki page](https://github.com/grisson2/rs485-communicator/wiki/Classes-methods)
+
 # Useful links
 
 [The RS485 design guide by TI](http://www.ti.com/lit/an/slla272c/slla272c.pdf)
