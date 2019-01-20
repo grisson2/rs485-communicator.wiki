@@ -3,7 +3,8 @@ RS485-comminicatoris a serial synchronization library for master to multi-slave 
 * **Organize serial data transfer** in order to avoid collisions when multiple devices uses the same shared medium (like a RS485 bus). This is done by a token-driven logic.
 * **All-to-All communication**: most of the libraries i've found just allow a **master-slave** communication. In my library a device can send a message to any other device.
 * **Message integrity** in order to detect when errors occurs during trnsmission. This is done by crc8 checks
-Protocol description
+
+# Protocol description
 Informations about protocol logic, with explicative diagrams can be found on the [RS485-communicator serial protocol documentation](https://github.com/grisson2/rs485-communicator/wiki/Synchronization-protocol-&-frame-structure).
 
 # Before start
