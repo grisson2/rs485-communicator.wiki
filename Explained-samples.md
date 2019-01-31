@@ -14,7 +14,7 @@ if(m->setStringPayload(stringMessage)){
 delete m;
 ```
 
-### Do heavy work on out write slot.
+### Do heavy work on our write slot.
 
 Sometimes can be useful to do some heavy task while we have the write permissions because in this time slot the RS485 bus is stopped and waiting for our response. This tipically is suggested if the heavy work can frooze the arduino.
 
