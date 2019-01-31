@@ -31,6 +31,8 @@ Get the count of exchanged tokens
 ##### byte getLocalAddress();
 Get the local serial address
 
+#### bool haveWritePermission();
+Get the current write permission status
 
 ***
 
